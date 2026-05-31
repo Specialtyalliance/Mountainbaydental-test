@@ -140,7 +140,7 @@ export const Navbar: React.FC = () => {
               <span className={`font-display text-xl font-bold leading-none transition-colors duration-300 ${
                 isScrolled || isOpen ? 'text-primary-teal' : 'text-white'
               }`}>
-                Dream Smile
+                Mountain Bay
               </span>
               <span className={`block text-overline uppercase tracking-wider transition-colors duration-300 ${
                 isScrolled || isOpen ? 'text-text-muted' : 'text-white/70'
@@ -152,7 +152,7 @@ export const Navbar: React.FC = () => {
               }`}>
                 <MapPin size={10} className="flex-shrink-0" />
                 <span className="text-[10px] font-medium tracking-wide whitespace-nowrap">
-                  801 Upland Ave, Upland, PA 19013
+                  801 E Main Ave, Morgan Hill, CA 95037
                 </span>
               </span>
             </div>
@@ -205,13 +205,13 @@ export const Navbar: React.FC = () => {
           {/* Desktop CTA */}
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href="tel:+16104999999"
+              href="tel:+16692218720"
               className={`flex items-center gap-2 text-sm font-medium transition-colors duration-300 ${
                 isScrolled ? 'text-text-main hover:text-primary-teal' : 'text-white/90 hover:text-white'
               }`}
             >
               <Phone size={16} />
-              <span>(610) 499-9999</span>
+              <span>(669) 221-8720</span>
             </a>
             <button
               onClick={openChatWidget}
@@ -248,7 +248,7 @@ export const Navbar: React.FC = () => {
                 <path d="M10 9a2 2 0 104 0" />
               </svg>
             </div>
-            <span className="font-display text-xl font-bold text-primary-teal">Dream Smile</span>
+            <span className="font-display text-xl font-bold text-primary-teal">Mountain Bay</span>
           </Link>
           <button
             onClick={() => setIsOpen(false)}
@@ -290,11 +290,11 @@ export const Navbar: React.FC = () => {
 
           <div className="mt-8 pt-6 border-t border-surface-200 space-y-4">
             <a
-              href="tel:+16104999999"
+              href="tel:+16692218720"
               className="flex items-center gap-3 py-3 px-4 text-text-main font-medium rounded-xl hover:bg-surface-100 transition-colors"
             >
               <Phone size={20} className="text-accent-aqua" />
-              (610) 499-9999
+              (669) 221-8720
             </a>
             <button onClick={openChatWidget} className="btn-primary w-full justify-center">
               Book Appointment

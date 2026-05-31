@@ -28,9 +28,9 @@ export const Footer: React.FC = () => {
                 Book Appointment
                 <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
               </button>
-              <a href="tel:+16104999999" className="btn-ghost">
+              <a href="tel:+16692218720" className="btn-ghost">
                 <Phone size={18} />
-                (610) 499-9999
+                (669) 221-8720
               </a>
             </div>
           </div>
@@ -50,7 +50,7 @@ export const Footer: React.FC = () => {
                 </svg>
               </div>
               <div>
-                <span className="font-display text-lg font-bold text-white leading-none">Dream Smile</span>
+                <span className="font-display text-lg font-bold text-white leading-none">Mountain Bay</span>
                 <span className="block text-[11px] uppercase tracking-widest text-white/50">Dental</span>
               </div>
             </div>
@@ -82,19 +82,19 @@ export const Footer: React.FC = () => {
             <h4 className="font-semibold text-sm uppercase tracking-wider text-white/80 mb-6">Contact</h4>
             <ul className="space-y-4">
               <li>
-                <a href="tel:+16104999999" className="flex items-start gap-3 group">
+                <a href="tel:+16692218720" className="flex items-start gap-3 group">
                   <Phone size={18} className="text-accent-aqua mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="text-sm font-medium text-white/90 group-hover:text-accent-aqua transition-colors">+1 (610) 499-9999</p>
+                    <p className="text-sm font-medium text-white/90 group-hover:text-accent-aqua transition-colors">+1 (669) 221-8720</p>
                     <p className="text-xs text-white/40">Call anytime</p>
                   </div>
                 </a>
               </li>
               <li>
-                <a href="mailto:dreamsmileonline@gmail.com" className="flex items-start gap-3 group">
+                <a href="mailto:info@mountainbaydental.com" className="flex items-start gap-3 group">
                   <Mail size={18} className="text-accent-aqua mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="text-sm font-medium text-white/90 group-hover:text-accent-aqua transition-colors">dreamsmileonline@gmail.com</p>
+                    <p className="text-sm font-medium text-white/90 group-hover:text-accent-aqua transition-colors">info@mountainbaydental.com</p>
                     <p className="text-xs text-white/40">We reply within 24 hours</p>
                   </div>
                 </a>
@@ -102,8 +102,8 @@ export const Footer: React.FC = () => {
               <li className="flex items-start gap-3">
                 <MapPin size={18} className="text-accent-aqua mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-sm text-white/90">801 Upland</p>
-                  <p className="text-sm text-white/90">PA 19013</p>
+                  <p className="text-sm text-white/90">16475 Los Gatos Blvd, Suite 110</p>
+                  <p className="text-sm text-white/90">Los Gatos, CA 95032</p>
                 </div>
               </li>
             </ul>
@@ -178,7 +178,7 @@ export const Footer: React.FC = () => {
       <div className="border-t border-white/10">
         <div className="container-wide py-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-white/40">
-            &copy; {currentYear} Dream Smile Dental. All rights reserved.
+            &copy; {currentYear} Mountain Bay Dental. All rights reserved.
           </p>
           <div className="flex gap-6 text-xs text-white/40">
             <span>Privacy Policy</span>

@@ -11,7 +11,7 @@ const TestimonialsPage: React.FC = () => {
     <>
       <HeroSection
         title="Patient Testimonials"
-        subtitle="Hear from our patients about their experiences at Dream Smile Dental"
+        subtitle="Hear from our patients about their experiences at Mountain Bay Dental"
         backgroundImage="https://images.pexels.com/photos/3881449/pexels-photo-3881449.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
         compact
       />

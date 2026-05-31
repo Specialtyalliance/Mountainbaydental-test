@@ -19,7 +19,7 @@ const paymentOptions = [
   },
   {
     icon: Heart,
-    title: 'Dream Smile Savings Plan',
+    title: 'Mountain Bay Savings Plan',
     desc: 'No insurance? No problem. Individual: $299/year. Family: $799/year. Includes cleanings, exams, X-rays, and discounts on treatments.',
   },
 ];

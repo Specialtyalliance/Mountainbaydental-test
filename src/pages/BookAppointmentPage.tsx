@@ -30,8 +30,8 @@ const BookAppointmentPage: React.FC = () => {
             <div>
               <h3 className="text-heading-sm text-text-main mb-1">Prefer to Call?</h3>
               <p className="text-body-sm text-text-light mb-3">Speak directly with our team.</p>
-              <a href="tel:+16104999999" className="text-accent-aqua font-semibold text-sm hover:text-primary-teal transition-colors">
-                (610) 499-9999
+              <a href="tel:+16692218720" className="text-accent-aqua font-semibold text-sm hover:text-primary-teal transition-colors">
+                (669) 221-8720
               </a>
             </div>
           </div>

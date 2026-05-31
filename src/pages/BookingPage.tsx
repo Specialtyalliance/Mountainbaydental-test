@@ -62,9 +62,9 @@ const BookingPage: React.FC = () => {
             <h3 className="font-display text-heading-md text-white mb-1">Need urgent care?</h3>
             <p className="text-white/70 text-sm">Emergency appointments available same-day.</p>
           </div>
-          <a href="tel:+16104999999" className="btn-primary !bg-white !text-primary-teal !border-white hover:!bg-accent-aqua-50">
+          <a href="tel:+16692218720" className="btn-primary !bg-white !text-primary-teal !border-white hover:!bg-accent-aqua-50">
             <Phone size={18} />
-            Call (610) 499-9999
+            Call (669) 221-8720
           </a>
         </div>
       </section>

@@ -18,7 +18,7 @@ const emergencies = [
 const faqItems = [
   { id: 'efaq-1', title: 'What counts as a dental emergency?', content: 'Severe pain, knocked-out teeth, uncontrolled bleeding, significant swelling, and broken teeth all require urgent care. When in doubt, call us.' },
   { id: 'efaq-2', title: 'How quickly can I be seen?', content: 'We reserve time daily for emergencies and can typically see you the same day you call.' },
-  { id: 'efaq-3', title: 'What should I do after hours?', content: 'Call our office number at (610) 499-9999. Our answering service will connect you with Dr. Tariq or the on-call dentist.' },
+  { id: 'efaq-3', title: 'What should I do after hours?', content: 'Call our office number at (669) 221-8720. Our answering service will connect you with our on-call dentist.' },
   { id: 'efaq-4', title: 'Will my insurance cover emergency care?', content: 'Most dental insurance plans cover emergency procedures. Our team will verify your benefits and explain your options before treatment.' },
 ];
 
@@ -39,9 +39,9 @@ const EmergencyPage: React.FC = () => {
             <AlertTriangle size={24} className="text-white" />
             <span className="text-white font-bold text-lg">Having a dental emergency?</span>
           </div>
-          <a href="tel:+16104999999" className="inline-flex items-center gap-2 bg-white text-error-red font-bold px-6 py-3 rounded-full hover:bg-gray-100 transition-colors">
+          <a href="tel:+16692218720" className="inline-flex items-center gap-2 bg-white text-error-red font-bold px-6 py-3 rounded-full hover:bg-gray-100 transition-colors">
             <Phone size={18} />
-            Call Now: (610) 499-9999
+            Call Now: (669) 221-8720
           </a>
         </div>
       </section>
@@ -79,7 +79,7 @@ const EmergencyPage: React.FC = () => {
             <div>
               <h3 className="text-heading-lg text-text-main mb-2">Emergency Hours</h3>
               <p className="text-text-light text-body leading-relaxed">
-                Our office is open Mon-Fri 9AM-5PM, but our phone line is available 24/7. For after-hours emergencies, our answering service will connect you directly with Dr. Tariq or the on-call dentist.
+                Our office is open Mon-Fri 9AM-5PM, but our phone line is available 24/7. For after-hours emergencies, our answering service will connect you directly with our on-call dentist.
               </p>
             </div>
           </div>

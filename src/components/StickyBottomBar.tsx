@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Phone, Calendar, Navigation } from 'lucide-react';
 import { openChatWidget } from '../utils/openChat';
 const DIRECTIONS_URL =
-  'https://www.google.com/maps/dir/?api=1&destination=801+Upland+Ave+Suite+B,+Upper+Chichester,+PA+19013';
+  'https://www.google.com/maps/dir/?api=1&destination=16475+Los+Gatos+Blvd+Suite+110+Los+Gatos+CA+95032';
 
 const StickyBottomBar: React.FC = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -30,7 +30,7 @@ const StickyBottomBar: React.FC = () => {
             Book Online 24/7
           </button>
           <a
-            href="tel:+16104999999"
+            href="tel:+16692218720"
             className="flex items-center gap-2.5 px-8 py-3.5 rounded-xl bg-primary-teal-900 text-white font-semibold text-[14px] hover:bg-primary-teal-800 hover:scale-[1.02] transition-all duration-200"
           >
             <Phone size={17} strokeWidth={2.2} />
@@ -59,7 +59,7 @@ const StickyBottomBar: React.FC = () => {
             Book 24/7
           </button>
           <a
-            href="tel:+16104999999"
+            href="tel:+16692218720"
             className="flex-1 flex items-center justify-center gap-2 py-3.5 rounded-xl bg-primary-teal-900 text-white font-semibold text-[13px] active:scale-[0.97] transition-transform duration-150"
           >
             <Phone size={16} strokeWidth={2.2} />

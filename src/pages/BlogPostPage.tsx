@@ -61,7 +61,7 @@ const BlogPostPage: React.FC = () => {
           </div>
           <div className="flex items-center gap-2">
             <User size={15} />
-            <span>Dr. Hamza Tariq</span>
+            <span>Mountain Bay Dental Team</span>
           </div>
         </div>
 
@@ -92,14 +92,14 @@ const BlogPostPage: React.FC = () => {
         <div className="mt-14 p-8 bg-surface-50 rounded-2xl border border-surface-100 flex flex-col sm:flex-row items-center gap-6">
           <img
             src="https://images.pexels.com/photos/5214958/pexels-photo-5214958.jpeg?auto=compress&cs=tinysrgb&w=200"
-            alt="Dr. Hamza Tariq"
+            alt="Mountain Bay Dental Team"
             className="w-20 h-20 rounded-full object-cover ring-4 ring-white shadow-card flex-shrink-0"
           />
           <div>
-            <p className="font-semibold text-text-main text-lg">Dr. Hamza Tariq</p>
-            <p className="text-text-muted text-sm mb-2">Lead Dentist & Practice Owner</p>
+            <p className="font-semibold text-text-main text-lg">Mountain Bay Dental Team</p>
+            <p className="text-text-muted text-sm mb-2">Mountain Bay Dental</p>
             <p className="text-text-light text-body-sm leading-relaxed">
-              Dr. Tariq is a graduate of NYU College of Dentistry with advanced training in cosmetic dentistry, implantology, and full-mouth rehabilitation.
+              Our team provides advanced dental care with a gentle touch, offering a full range of cosmetic, restorative, and preventive services in Los Gatos, CA.
             </p>
           </div>
         </div>

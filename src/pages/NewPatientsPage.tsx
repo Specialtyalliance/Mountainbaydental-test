@@ -25,7 +25,7 @@ const NewPatientsPage: React.FC = () => {
     <>
       <HeroSection
         title="Welcome, New Patients"
-        subtitle="Everything you need to know about your first visit to Dream Smile Dental"
+        subtitle="Everything you need to know about your first visit to Mountain Bay Dental"
         backgroundImage="https://images.pexels.com/photos/3881449/pexels-photo-3881449.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
         compact
       />

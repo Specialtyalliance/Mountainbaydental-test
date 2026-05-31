@@ -72,7 +72,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
                 Book Online 24/7
                 <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
               </button>
-              <a href="tel:+16104999999" className="btn-ghost group">
+              <a href="tel:+16692218720" className="btn-ghost group">
                 <Phone size={18} />
                 Call Us 24/7
               </a>
@@ -86,7 +86,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({
                 Book Online 24/7
                 <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
               </button>
-              <a href="tel:+16104999999" className="btn-ghost group">
+              <a href="tel:+16692218720" className="btn-ghost group">
                 <Phone size={18} />
                 Call Us 24/7
               </a>

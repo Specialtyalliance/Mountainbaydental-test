@@ -5,9 +5,9 @@ import SectionHeading from '../components/SectionHeading';
 import BookCTA from '../components/BookCTA';
 
 const contactInfo = [
-  { icon: MapPin, title: 'Our Location', lines: ['801 Upland', 'PA 19013'] },
-  { icon: Phone, title: 'Phone', lines: ['+1 (610) 499-9999'], href: 'tel:+16104999999' },
-  { icon: Mail, title: 'Email', lines: ['dreamsmileonline@gmail.com'], href: 'mailto:dreamsmileonline@gmail.com' },
+  { icon: MapPin, title: 'Our Location', lines: ['16475 Los Gatos Blvd, Suite 110', 'Los Gatos, CA 95032'] },
+  { icon: Phone, title: 'Phone', lines: ['+1 (669) 221-8720'], href: 'tel:+16692218720' },
+  { icon: Mail, title: 'Email', lines: ['info@mountainbaydental.com'], href: 'mailto:info@mountainbaydental.com' },
   { icon: Clock, title: 'Office Hours', lines: ['Mon-Fri: 9AM - 5PM', 'Sat-Sun: Closed'] },
 ];
 
@@ -55,9 +55,9 @@ const ContactPage: React.FC = () => {
         <div className="container-wide text-center">
           <h3 className="font-display text-heading-lg text-white mb-3">Dental Emergency?</h3>
           <p className="text-white/70 text-body mb-6">We offer same-day appointments for dental emergencies.</p>
-          <a href="tel:+16104999999" className="btn-primary !bg-white !text-primary-teal !border-white hover:!bg-accent-aqua-50">
+          <a href="tel:+16692218720" className="btn-primary !bg-white !text-primary-teal !border-white hover:!bg-accent-aqua-50">
             <Phone size={18} />
-            Call Now: (610) 499-9999
+            Call Now: (669) 221-8720
           </a>
         </div>
       </section>

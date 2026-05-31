@@ -65,7 +65,7 @@ const stats = [
 const whyChoose = [
   { icon: Shield, title: 'Advanced Technology', desc: 'State-of-the-art digital equipment for precise, comfortable treatment.' },
   { icon: Heart, title: 'Gentle Care', desc: 'Patient comfort is our top priority with sedation options available.' },
-  { icon: Award, title: 'Expert Team', desc: 'University of Pennsylvania-trained doctors with decades of experience.' },
+  { icon: Award, title: 'Expert Team', desc: 'Top 1% Diamond Plus Invisalign provider with extensive cosmetic and restorative experience.' },
   { icon: Sparkles, title: 'Beautiful Results', desc: 'Customized treatment plans designed to achieve your dream smile.' },
 ];
 
@@ -134,7 +134,7 @@ const HomePage: React.FC = () => {
       {/* Hero */}
       <HeroSection
         title="Your Smile Deserves the Best Care"
-        subtitle="At Dream Smile Dental, we combine advanced technology with compassionate care to create beautiful, healthy smiles that last a lifetime."
+        subtitle="At Mountain Bay Dental, we combine advanced technology with compassionate care to create beautiful, healthy smiles that last a lifetime."
         backgroundImage="/Screen_Shot_2026-04-26_at_3.43.17_PM.png"
         extraActions={
           <button
@@ -184,7 +184,7 @@ const HomePage: React.FC = () => {
               <SectionHeading
                 overline="Welcome"
                 title="Where Comfort Meets Excellence in Dental Care"
-                subtitle="At Dream Smile Dental, we believe that a healthy smile is essential to your overall well-being and confidence. Our team of experienced professionals is dedicated to providing personalized, comprehensive dental care in a comfortable and welcoming environment."
+                subtitle="At Mountain Bay Dental, we believe that a healthy smile is essential to your overall well-being and confidence. Our team of experienced professionals is dedicated to providing personalized, comprehensive dental care in a comfortable and welcoming environment."
               />
               <p className="text-text-light text-body leading-relaxed mb-8">
                 From routine check-ups to advanced cosmetic procedures, we utilize state-of-the-art technology and gentle techniques to ensure you receive the highest quality care. Our patient-centered approach means we take the time to listen to your concerns, answer your questions, and develop treatment plans tailored to your unique needs and goals.
@@ -236,7 +236,7 @@ const HomePage: React.FC = () => {
                     </div>
                   </div>
                 </div>
-                <p className="text-caption text-text-muted">Recognized as a top dental practice in Pennsylvania</p>
+                <p className="text-caption text-text-muted">Recognized as a top dental practice in California</p>
               </div>
             </div>
           </div>

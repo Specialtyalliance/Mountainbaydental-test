@@ -27,7 +27,7 @@ const AboutPage: React.FC = () => {
   return (
     <>
       <HeroSection
-        title="About Dream Smile Dental"
+        title="About Mountain Bay Dental"
         subtitle="Learn about our mission, values, and commitment to excellence in dental care"
         backgroundImage="https://images.pexels.com/photos/3845748/pexels-photo-3845748.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
         compact
@@ -51,8 +51,8 @@ const AboutPage: React.FC = () => {
                     <Award size={20} className="text-accent-aqua" />
                   </div>
                   <div>
-                    <p className="font-bold text-text-main text-sm">UPenn Trained</p>
-                    <p className="text-caption text-text-muted">School of Dental Medicine</p>
+                    <p className="font-bold text-text-main text-sm">Top 1% Provider</p>
+                    <p className="text-caption text-text-muted">Diamond Plus Invisalign</p>
                   </div>
                 </div>
               </div>
@@ -60,16 +60,16 @@ const AboutPage: React.FC = () => {
             <div>
               <SectionHeading
                 overline="Our Story"
-                title="Excellence in Dental Care Led by Dr. Hamza Tariq"
+                title="Excellence in Dental Care in Los Gatos, CA"
               />
               <p className="text-text-light text-body leading-relaxed mb-6">
-                Dream Smile Dental is led by Dr. Hamza Tariq, a distinguished graduate of NYU College of Dentistry, one of the nation's top 5 dental schools. Dr. Tariq's exceptional academic background, combined with his commitment to staying at the forefront of dental innovation, has established him as a leading dental professional in the region.
+                Mountain Bay Dental is a premier dental practice in Los Gatos, California dedicated to delivering gentle, compassionate, and informative care. Our team is committed to treating every patient like family, taking the time to listen, educate, and provide the highest quality dental experience.
               </p>
               <p className="text-text-light text-body leading-relaxed mb-6">
-                After graduating with honors, Dr. Tariq pursued advanced training in cosmetic dentistry, implantology, and the latest digital dental technologies. His dedication to excellence and patient-centered approach has earned him numerous accolades and a reputation for delivering outstanding results with a gentle, compassionate touch.
+                We are proud to be a Top 1% Diamond Plus Invisalign provider, offering a full spectrum of cosmetic, restorative, and preventive dental services. Our state-of-the-art facility is equipped with the latest digital technology to ensure precise, comfortable, and efficient treatment.
               </p>
               <p className="text-text-light text-body leading-relaxed">
-                Today, Dream Smile Dental reflects Dr. Tariq's vision of combining clinical excellence with genuine compassion. Our state-of-the-art facility features the latest dental technology, enabling us to provide comprehensive care that meets the highest standards of modern dentistry.
+                At Mountain Bay Dental, we believe every patient deserves a beautiful, healthy smile. Our patient-centered approach means we tailor each treatment plan to your unique goals, helping you achieve lasting results with confidence.
               </p>
             </div>
           </div>
@@ -124,10 +124,10 @@ const AboutPage: React.FC = () => {
                 title="Comprehensive, Personalized & Preventive"
               />
               <p className="text-text-light text-body leading-relaxed mb-6">
-                At Dream Smile Dental, Dr. Tariq leads our team with a holistic approach to dental care. Drawing from his prestigious education at NYU College of Dentistry and years of advanced training, he focuses on identifying and addressing the root causes of dental issues to provide long-lasting solutions.
+                At Mountain Bay Dental, our team takes a holistic approach to dental care. We combine the latest digital technology with years of advanced training to identify and address the root causes of dental issues, delivering long-lasting, beautiful results for every patient.
               </p>
               <p className="text-text-light text-body leading-relaxed mb-8">
-                Our preventive philosophy means we work with you to establish healthy habits and routine care that can help you avoid more extensive and costly treatments in the future.
+                Our preventive philosophy means we partner with you to establish healthy habits and routine care that help you avoid more extensive treatments in the future.
               </p>
               <div className="space-y-3 mb-10">
                 {[

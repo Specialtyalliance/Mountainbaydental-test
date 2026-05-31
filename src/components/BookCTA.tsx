@@ -19,9 +19,9 @@ const BookCTA: React.FC<BookCTAProps> = ({ className = '', specialContrast = fal
         <ArrowRight size={18} className="transition-transform duration-300 group-hover:translate-x-1" />
       </button>
       <a
-        href="tel:+16104999999"
+        href="tel:+16692218720"
         className={specialContrast ? 'btn-ghost' : 'btn-secondary'}
-        aria-label="Call our office at +1 (610) 499-9999"
+        aria-label="Call our office at +1 (669) 221-8720"
       >
         <Phone size={18} />
         Call Us 24/7

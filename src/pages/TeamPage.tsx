@@ -123,7 +123,7 @@ const TeamPage: React.FC = () => {
           />
           <div className="space-y-5 text-text-light text-body leading-relaxed">
             <p>
-              At Dream Smile Dental, we believe that the best dental care comes from a collaborative approach. Each member of our team brings unique expertise and perspective, allowing us to provide comprehensive care that addresses all aspects of your oral health.
+              At Mountain Bay Dental, we believe that the best dental care comes from a collaborative approach. Each member of our team brings unique expertise and perspective, allowing us to provide comprehensive care that addresses all aspects of your oral health.
             </p>
             <p>
               We're committed to ongoing education and staying at the forefront of dental advances. Our team regularly attends professional development courses, conferences, and training sessions to ensure we're providing the most current, evidence-based care.
@@ -141,7 +141,7 @@ const TeamPage: React.FC = () => {
         <div className="container-wide relative z-10 text-center">
           <p className="text-overline uppercase tracking-widest text-accent-aqua mb-4">Welcome</p>
           <h2 className="font-display text-display-sm md:text-display-md text-white max-w-3xl mx-auto mb-6">
-            Join Our Dream Smile Family
+            Join Our Mountain Bay Family
           </h2>
           <p className="text-white/70 text-body-lg max-w-2xl mx-auto mb-10">
             Experience the difference our team can make for your dental health and confidence. We're accepting new patients and would be honored to welcome you.
